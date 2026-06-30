@@ -102,7 +102,6 @@
 
 ## 📞 Связь со мной
 
-- 🌐 [Сайт проекта](https://magofrays.sknt.ru)
 - ✉️ [Email](mailto:vadimpozdeev2005@gmail.com)
 - 🐙 [GitHub](https://github.com/magofrays)
 
