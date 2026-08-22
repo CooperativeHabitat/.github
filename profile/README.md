@@ -57,7 +57,7 @@
 ## 🌟 Попробовать в деле
 
 Готовое демо доступно по адресу:  
-👉 **[https://magofrays.sknt.ru/cohab](https://magofrays.sknt.ru/cohab)**
+👉 **[https://cohab.magofrays.ru](https://cohab.magofrays.ru)**
 
 Сервис активно развивается, и я постоянно добавляю новые функции!
 
